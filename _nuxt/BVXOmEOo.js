@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,P as t,at as n,j as r,q as i,yt as a}from"#entry";import{t as o}from"./Blnz1Kn1.js";var s=e({__name:`[page]`,setup(e){let s=String(r().params.page),c=Number(s);if(!/^[1-9]\d*$/.test(s)||c<2)throw t({status:404,statusText:`Page not found`,fatal:!0});return(e,t)=>(n(),i(o,{page:a(c)},null,8,[`page`]))}});export{s as default};

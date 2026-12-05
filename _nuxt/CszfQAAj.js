@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,at as t,q as n}from"#entry";import"./BSrQmUE4.js";import{t as r}from"./Blnz1Kn1.js";var i=e({__name:`index`,async setup(e){return(e,i)=>(t(),n(r,{page:1}))}});export{i as default};

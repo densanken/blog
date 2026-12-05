@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,P as t,at as n,j as r,q as i,yt as a}from"#entry";import{t as o}from"./BSbRYwJ8.js";var s=e({__name:`[page]`,setup(e){let s=r(),c=String(s.params.page),l=Number(c);if(!/^[1-9]\d*$/.test(c)||l<2)throw t({status:404,statusText:`Page not found`,fatal:!0});return(e,t)=>(n(),i(o,{"author-id":a(s).params.author,page:a(l)},null,8,[`author-id`,`page`]))}});export{s as default};
