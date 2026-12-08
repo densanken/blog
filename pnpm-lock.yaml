@@ -247,7 +247,7 @@ importers:
         version: 7.3.1(39138869566e023549e949ef8dc62c53)
       open-graph-scraper:
         specifier: ^6.13.0
-        version: 6.13.0
+        version: 6.14.0
       pagefind:
         specifier: ^1.6.0
         version: 1.6.0
@@ -5495,9 +5495,9 @@ packages:
   oniguruma-to-es@4.3.6:
     resolution: {integrity: sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA==}
 
-  open-graph-scraper@6.13.0:
-    resolution: {integrity: sha512-b9/HlkMMQDnw9kiKr5BfWUBwTfAzCP/fEyhhOlwB9JH0aeiYMqYYsSLt/NeG2oeDGbFoDK86UuDNtJss+U5hcw==}
-    engines: {node: '>=20.0.0'}
+  open-graph-scraper@6.14.0:
+    resolution: {integrity: sha512-T9IIzx9zDAxEiRNh74Bu5+4WUYhDUs0jj438TkBYonMIRIABPf8ukoHsRlWdScdt73srGXHeeB3Alzk11AqELA==}
+    engines: {node: '>=22.19.0'}
 
   open@11.0.4:
     resolution: {integrity: sha512-++Zlftm0kVLPmzC06t6epuWmcRMDbI4z5P3NNX979WA/k23+NtSOynEGzsVfZwguKw2mi5umVgnBlJQMwRz4Pg==}
@@ -13091,12 +13091,12 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  open-graph-scraper@6.13.0:
+  open-graph-scraper@6.14.0:
     dependencies:
       chardet: 2.2.0
       cheerio: 1.2.0
       iconv-lite: 0.7.3
-      undici: 7.30.2
+      undici: 8.14.1
 
   open@11.0.4:
     dependencies:
