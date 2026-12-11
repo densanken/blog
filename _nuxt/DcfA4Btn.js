@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,at as t,j as n,q as r,yt as i}from"#entry";import{t as a}from"./Bv3uvUzb.js";var o=e({__name:`index`,setup(e){let o=n().params.author;return(e,n)=>(t(),r(a,{"author-id":i(o),page:1},null,8,[`author-id`]))}});export{o as default};
