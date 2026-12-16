@@ -295,7 +295,7 @@ importers:
         version: 4.6.1
       simple-icons:
         specifier: ^16.38.0
-        version: 16.40.0
+        version: 16.41.0
       undici:
         specifier: ^8.12.4
         version: 8.14.1
@@ -6120,8 +6120,8 @@ packages:
   simple-get@4.0.1:
     resolution: {integrity: sha512-brv7p5WgH0jmQJr1ZDDfKDOSeWWg+OVypG99A/5vYGPqJ6pxiaHLy8nxtFjBA7oMa01ebA9gfh1uMCFqOuXxvA==}
 
-  simple-icons@16.40.0:
-    resolution: {integrity: sha512-mR75mzXiX1woDbERaCYfDOn9/AuneWb0c4N+fLjqi5foLEz7HT4nYJfXZD1p8qwbFRVYvMAGHkc7ME4TnDCQyA==}
+  simple-icons@16.41.0:
+    resolution: {integrity: sha512-29nOUWjDlGmcPn2IOPbYRsvDDPnQgtI3WHv2Fm/BD4eVe8rtdf+h07v4rAEco0B/jx9H3vsFjPbKZzrbzs/xbQ==}
     engines: {node: '>=0.12.18'}
 
   sisteransi@2.0.0:
@@ -13967,7 +13967,7 @@ snapshots:
       once: 1.4.0
       simple-concat: 1.0.1
 
-  simple-icons@16.40.0: {}
+  simple-icons@16.41.0: {}
 
   sisteransi@2.0.0: {}
 
