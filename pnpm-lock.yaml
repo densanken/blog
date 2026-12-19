@@ -205,7 +205,7 @@ importers:
         version: 7.3.1(ca55afc91a27f93453401dcfb4e3434d)
       '@nuxtjs/sitemap':
         specifier: ^9.1.0
-        version: 9.4.0(21b71bf5e179f55a6158f63f40d5b376)
+        version: 9.4.1(21b71bf5e179f55a6158f63f40d5b376)
       '@panzoom/panzoom':
         specifier: ^4.6.2
         version: 4.6.2
@@ -1353,8 +1353,8 @@ packages:
       zod:
         optional: true
 
-  '@nuxtjs/sitemap@9.4.0':
-    resolution: {integrity: sha512-S6oO/S0888EsyrxfNdYswx66sXkJmMcT1Y0segjdX6dvbl5EUdoTlWleJnecYg4cLLPCMJ+Urx98yvQAQFESQA==}
+  '@nuxtjs/sitemap@9.4.1':
+    resolution: {integrity: sha512-L+jnCSB7QYNP4235N8bqBALnu5YFsKfCpElx61nzk4DI7217ZLBJFy6NmbVcuZBh29URgfz90wp0O0a4eHxeNA==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
     peerDependencies:
       nuxt: ^4.6.0 || ^5.0.0
@@ -8573,7 +8573,7 @@ snapshots:
       - unplugin
       - vue
 
-  '@nuxtjs/sitemap@9.4.0(21b71bf5e179f55a6158f63f40d5b376)':
+  '@nuxtjs/sitemap@9.4.1(21b71bf5e179f55a6158f63f40d5b376)':
     dependencies:
       '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.161.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       consola: 3.4.2
