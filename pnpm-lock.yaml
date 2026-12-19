@@ -247,7 +247,7 @@ importers:
         version: 7.4.0(f9b216b9dca6ed2f815b1b0a707be0a8)
       open-graph-scraper:
         specifier: ^6.13.0
-        version: 6.14.0
+        version: 6.14.1
       pagefind:
         specifier: ^1.6.0
         version: 1.6.0
@@ -5536,8 +5536,8 @@ packages:
   oniguruma-to-es@4.3.6:
     resolution: {integrity: sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA==}
 
-  open-graph-scraper@6.14.0:
-    resolution: {integrity: sha512-T9IIzx9zDAxEiRNh74Bu5+4WUYhDUs0jj438TkBYonMIRIABPf8ukoHsRlWdScdt73srGXHeeB3Alzk11AqELA==}
+  open-graph-scraper@6.14.1:
+    resolution: {integrity: sha512-sWQmrnCvN9OyVP5ttcFf/DJ2nyGilZLBZwZUm1RAecUGKzYpK/ozvDsm0DbX0HiNahZHZ74KE4U8mNafpbFfKQ==}
     engines: {node: '>=22.19.0'}
 
   open@11.0.4:
@@ -13131,7 +13131,7 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  open-graph-scraper@6.14.0:
+  open-graph-scraper@6.14.1:
     dependencies:
       chardet: 2.2.0
       cheerio: 1.2.0
