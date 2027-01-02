@@ -362,7 +362,7 @@ importers:
         version: 8.79.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       vfile:
         specifier: ^6.0.3
-        version: 6.0.3
+        version: 6.0.4
       vitest:
         specifier: ^5.1.0
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
@@ -6650,8 +6650,8 @@ packages:
   vfile-message@4.0.4:
     resolution: {integrity: sha512-66ycRswIkNmHH9PHku7ADtv5RVwgIrOcuv3J8Svz6h4qgGRrKVa+9/neuKyJZUXyOpYwLTvS+whZ4R2urHHgQg==}
 
-  vfile@6.0.3:
-    resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==}
+  vfile@6.0.4:
+    resolution: {integrity: sha512-bNnhcuoou15B37zccgE6qQcJBYx2mD0MRz7znHDXF7OjBMwPN3Gk5O2o3l8qMDK+7ZzjqbUme53dwhNIUklcBw==}
 
   vite-node@6.0.0:
     resolution: {integrity: sha512-oj4PVrT+pDh6GYf5wfUXkcZyekYS8kKPfLPXVl8qe324Ec6l4K2DUKNadRbZ3LQl0qGcDz+PyOo7ZAh00Y+JjQ==}
@@ -8504,7 +8504,7 @@ snapshots:
       unist-builder: 4.0.0
       unist-util-visit: 5.2.0
       unwasm: 0.6.3
-      vfile: 6.0.3
+      vfile: 6.0.4
     transitivePeerDependencies:
       - '@nuxt/schema'
       - confbox
@@ -8567,7 +8567,7 @@ snapshots:
       unist-builder: 4.0.0
       unist-util-visit: 5.2.0
       unwasm: 0.6.3
-      vfile: 6.0.3
+      vfile: 6.0.4
     transitivePeerDependencies:
       - '@nuxt/schema'
       - confbox
@@ -11393,7 +11393,7 @@ snapshots:
       devlop: 1.1.0
       hast-util-from-parse5: 8.0.4
       parse5: 8.1.1
-      vfile: 6.0.3
+      vfile: 6.0.4
       vfile-message: 4.0.4
 
   hast-util-from-parse5@8.0.4:
@@ -11403,7 +11403,7 @@ snapshots:
       devlop: 1.1.0
       hastscript: 9.0.3
       property-information: 7.2.0
-      vfile: 6.0.3
+      vfile: 6.0.4
       vfile-location: 5.0.4
       web-namespaces: 2.0.1
 
@@ -11455,7 +11455,7 @@ snapshots:
       parse5: 8.1.1
       unist-util-position: 5.0.0
       unist-util-visit: 5.2.0
-      vfile: 6.0.3
+      vfile: 6.0.4
       web-namespaces: 2.0.1
       zwitch: 2.0.4
 
@@ -12081,7 +12081,7 @@ snapshots:
       trim-lines: 3.0.1
       unist-util-position: 5.0.0
       unist-util-visit: 5.2.0
-      vfile: 6.0.3
+      vfile: 6.0.4
 
   mdast-util-to-markdown@2.2.3:
     dependencies:
@@ -13551,7 +13551,7 @@ snapshots:
       hast-util-to-text: 4.0.3
       katex: 0.16.47
       unist-util-visit-parents: 6.1.0
-      vfile: 6.0.3
+      vfile: 6.0.4
 
   rehype-mermaid@3.0.0(playwright@1.66.1):
     dependencies:
@@ -13563,7 +13563,7 @@ snapshots:
       space-separated-tokens: 2.0.2
       unified: 11.0.5
       unist-util-visit-parents: 6.1.0
-      vfile: 6.0.3
+      vfile: 6.0.4
     optionalDependencies:
       playwright: 1.66.1
 
@@ -13576,7 +13576,7 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.5
       hast-util-raw: 9.2.1
-      vfile: 6.0.3
+      vfile: 6.0.4
 
   rehype-remark@10.0.1:
     dependencies:
@@ -13584,7 +13584,7 @@ snapshots:
       '@types/mdast': 4.0.4
       hast-util-to-mdast: 10.1.4
       unified: 11.0.5
-      vfile: 6.0.3
+      vfile: 6.0.4
 
   rehype-sanitize@6.0.0:
     dependencies:
@@ -13676,7 +13676,7 @@ snapshots:
       '@types/mdast': 4.0.4
       mdast-util-to-hast: 13.2.2
       unified: 11.0.5
-      vfile: 6.0.3
+      vfile: 6.0.4
 
   remark-stringify@11.0.0:
     dependencies:
@@ -14307,7 +14307,7 @@ snapshots:
       extend: 3.0.2
       is-plain-obj: 4.1.0
       trough: 2.2.0
-      vfile: 6.0.3
+      vfile: 6.0.4
 
   unifont@1.0.3:
     dependencies:
@@ -14542,14 +14542,14 @@ snapshots:
   vfile-location@5.0.4:
     dependencies:
       '@types/unist': 3.0.3
-      vfile: 6.0.3
+      vfile: 6.0.4
 
   vfile-message@4.0.4:
     dependencies:
       '@types/unist': 3.0.3
       unist-util-stringify-position: 4.0.0
 
-  vfile@6.0.3:
+  vfile@6.0.4:
     dependencies:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
